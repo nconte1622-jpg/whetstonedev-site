@@ -32,7 +32,7 @@
   <main id="main" class="wrap">
     <p class="eyebrow">Brief for iPhone</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: <time datetime="2026-11-16">November 16, 2026</time></p>
+    <p class="meta">Effective date: <time datetime="2026-12-08">December 8, 2026</time></p>
 
     <p class="lede">This explains what the Brief app collects, why, who else handles it, what other readers can see, and how to delete it.</p>
 
@@ -40,7 +40,7 @@
       <h2 id="short">The short version</h2>
       <ul>
         <li>We collect what Brief needs to work: your account, what you read and your quiz results, the choices you save in Shape tomorrow, and anything you choose to add to your profile.</li>
-        <li>Other readers see the name you put on the board (or “Reader”) and your scores. Your photo, where you’re from, your college and your email are visible only to you.</li>
+        <li>Other readers see the name you put on the board (or “Reader”) and your scores. A friend you debate sees your display name and the lines you write, once both of you have written. Your photo, where you’re from, your college and your email are visible only to you.</li>
         <li>No ads. We don’t sell your data, and we don’t track you across other companies’ apps or websites.</li>
         <li>You can delete your account in the app: <span class="path">Profile → Delete account</span>, the last row of the list.</li>
       </ul>
@@ -126,6 +126,20 @@
       <li><strong>Reports and blocks.</strong> When you report a reader, we keep the reason you picked, your optional note, who reported whom, and the reader’s name and squad name as they were shown. Blocking someone also sends us a report. A person at Brief reads every report, and the reported reader isn’t told who sent it. Each report sends a short alert to our team’s private Discord channel with the reason and the reported name and squad name, never your note, your email or anyone’s account ID.</li>
     </ul>
 
+    <h3 id="debates-with-friends">Debates with friends</h3>
+    <p>You can challenge a friend to a debate on one of the day’s motions by sharing a code. This is for accounts only. Here is what Brief keeps when you do.</p>
+    <ul>
+      <li><strong>What we keep.</strong> The match: the motion, the two players, the side each took, when each turn was due, and the scores. Each line you write in a match, and whether it passed our screening. A line that didn’t pass is kept only in your own match, and only you see why. Any report you make about a line or a player, and any player you block.</li>
+      <li><strong>Who sees it.</strong> Your opponent sees your display name (or “A reader”) and your lines, but only lines that passed screening, and only once you have both written. Your opponent never sees your email, your account ID or anything else from your account. If a line or a player is reported, a person at Brief reads the reported line and its match to decide what to do. Blocking someone in a debate doesn’t tell them, or Brief’s team.</li>
+      <li><strong>Screening.</strong> Before your opponent sees a line, Brief checks it automatically: for crisis language, links, email addresses, handles, phone numbers and abuse. One of those checks is made by our AI provider, Anthropic, which processes the line for us only to screen and score it. You’re asked once before your first line is sent. A line that doesn’t pass isn’t shown; you’re told why and asked to reword it.</li>
+      <li><strong>Reports.</strong> You can report a line or a player at any time, from the debate. Next to the report form in the app is our address, <a href="mailto:dev@whetstonedev.net">dev@whetstonedev.net</a>, if you’d rather write to us.</li>
+      <li><strong>How long we keep it.</strong> Your lines in a match, and the match itself, are deleted 90 days after the match ends. A reported line and the report are kept until the report is closed, plus 90 days. Blocks stay until you unblock the player or delete your account.</li>
+      <li><strong>Codes.</strong> You add a friend only by sharing a code. Brief doesn’t read your contacts.</li>
+      <li><strong>Notifications.</strong> If you allow notifications, Brief tells you when it’s your turn (see <a href="#notifications">Notifications</a>).</li>
+      <li><strong>Age.</strong> Brief is rated 16+ on the App Store, including debates with friends.</li>
+      <li><strong>Deleting.</strong> Deleting your account deletes your matches, your lines and your blocks. A line someone reported is kept with its report, as above, and then deleted.</li>
+    </ul>
+
     <h3>Purchases</h3>
     <p>Brief Pro is bought through the App Store. Apple handles payment, and we never see your card details. RevenueCat, our subscription service, links your purchase to your Brief account ID and tells our server whether your account has Brief Pro.</p>
 
@@ -137,7 +151,7 @@
 
 
     <h3 id="notifications">Notifications</h3>
-    <p>If you allow notifications, Brief stores your device’s push token (a code from Apple that lets us send a notification to your device) with your account. We use it only to tell you when a Deep Dive you started or joined is ready, or did not finish. Notifications are sent through Apple’s Push Notification service; no other company receives your token. The token is removed when you sign out, when Apple tells us it is no longer valid, or when you delete your account. You can turn notifications off at any time in your iPhone’s Settings.</p>
+    <p>If you allow notifications, Brief stores your device’s push token (a code from Apple that lets us send a notification to your device) with your account. We use it only to tell you when a Deep Dive you started or joined is ready, or did not finish, and when it’s your turn in a debate with a friend. Notifications are sent through Apple’s Push Notification service; no other company receives your token. The token is removed when you sign out, when Apple tells us it is no longer valid, or when you delete your account. You can turn notifications off at any time in your iPhone’s Settings.</p>
 
     <h3>On your phone</h3>
     <p>Your sign-in is stored encrypted on your phone, with its key in the iPhone Keychain. Your settings, streak and recently loaded briefs are stored in the app so it opens quickly and works offline, along with two days of Shape tomorrow’s reading signals. Deleting the app removes them.</p>
@@ -145,7 +159,7 @@
     <!-- ── 3 ──────────────────────────────────────────────────────────── -->
     <h2 id="permissions">Permissions Brief asks for</h2>
     <ul>
-      <li><strong>Notifications:</strong> only when you turn on the daily reminder or ask to be told when a Deep Dive is ready. The daily reminder is scheduled on your phone, at the time you choose; turn it on or off in <span class="path">Profile → Notifications</span>. A Deep Dive notification is sent through Apple (see <a href="#notifications">Notifications</a> above). You can turn all of Brief’s notifications off in your iPhone’s Settings.</li>
+      <li><strong>Notifications:</strong> only when you turn on the daily reminder, ask to be told when a Deep Dive is ready, or start a debate with a friend. The daily reminder is scheduled on your phone, at the time you choose; turn it on or off in <span class="path">Profile → Notifications</span>. A Deep Dive notification is sent through Apple (see <a href="#notifications">Notifications</a> above). You can turn all of Brief’s notifications off in your iPhone’s Settings.</li>
       <li><strong>Camera and photos:</strong> only when you choose to take or pick a profile photo.</li>
       <li><strong>Microphone and speech recognition:</strong> only when you speak in a debate.</li>
     </ul>
@@ -157,9 +171,10 @@
       <li><strong>The weekly leaderboard and your league:</strong> your name on the board (or “Reader” if you haven’t set one, and always “Reader” for guests), your points, how many quizzes you took, your rank and how it moved, and when you last finished a quiz, to the minute.</li>
       <li><strong>Squads you join:</strong> your nickname, points, quiz count and rank, and whether you started the squad. Every member can see the squad’s invite code.</li>
       <li><strong>Challenges:</strong> the reader who sends you a challenge, or takes yours, sees your name and score for that quiz, and your answers once you’ve both played.</li>
+      <li><strong>Debates with friends:</strong> the friend you debate sees your display name (or “A reader”) and the lines you write that passed our screening, once you have both written that round, and you both see the scores (see <a href="#debates-with-friends">Debates with friends</a>).</li>
       <li><strong>Polls:</strong> totals only, shown after 10 votes. Nobody sees how you voted.</li>
     </ul>
-    <p>Other readers never see your email, photo, where you’re from, your college, your debates or your account ID. If you block someone, they’re hidden from you on the leaderboard, in squads and in your challenges. They aren’t told.</p>
+    <p>Other readers never see your email, photo, where you’re from, your college, your debates with Brief’s AI or your account ID. If you block someone, they’re hidden from you on the leaderboard, in squads, in your challenges and in debates. They aren’t told.</p>
 
     <!-- ── 5 ──────────────────────────────────────────────────────────── -->
     <h2 id="third-parties">Who else handles your data</h2>
@@ -193,9 +208,9 @@
       <h3 id="p-anthropic">Anthropic</h3>
       <dl>
         <dt>Receives</dt>
-        <dd>Debate conversations and Deep Dive subjects, sent from our server without your name, email or account ID.</dd>
+        <dd>Debate conversations, the lines you write in a debate with a friend, and Deep Dive subjects, sent from our server without your name, email or account ID.</dd>
         <dt>Why</dt>
-        <dd>The AI that writes the briefs, the debate replies and Deep Dives.</dd>
+        <dd>The AI that writes the briefs, the debate replies and Deep Dives, and that screens and scores the lines in debates with friends.</dd>
         <dt>Policy</dt>
         <dd><a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a></dd>
       </dl>
@@ -254,7 +269,7 @@
       <h3 id="p-discord">Discord</h3>
       <dl>
         <dt>Receives</dt>
-        <dd>Alerts to our team’s private channel: for a report, its reason and the reported name and squad name. Never an email, account ID or your note.</dd>
+        <dd>Alerts to our team’s private channel: for a report, its reason and the reported name and squad name; for a report in a debate with a friend, its reason, the reported name and whether it’s about a line or the match, never the line itself; and a reminder while any debate report is open, with report numbers and times only. Never an email, account ID or your note.</dd>
         <dt>Why</dt>
         <dd>So a person sees every report quickly.</dd>
         <dt>Policy</dt>
