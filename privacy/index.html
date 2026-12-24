@@ -94,6 +94,7 @@
       <li>The briefs and stories you open and how long you spend reading them.</li>
       <li>Your quiz answers and scores, your streak, and your usage of features with monthly limits.</li>
       <li>Your topics, daily goal and reminder time, your phone’s time zone, and a news region taken from your phone’s language and region setting.</li>
+      <li>The days you open the app, and how often the Wellbriefed Pro page was shown to you.</li>
       <li>Your votes in story polls.</li>
       <li>The side you pick in the daily debate. It can show your views, so other readers only ever see totals, once 10 people have picked. It’s deleted with your account.</li>
     </ul>
@@ -111,12 +112,11 @@
     <p><strong>“Anything specific?”</strong> If you type something there, it’s sent to our server to be matched to a topic or a recent story, and then dropped. The words aren’t stored or logged, and they’re never sent to our AI provider. A match is added to the sheet as a lean or a follow, and is saved only if you save.</p>
     <p>To suggest what pulled you in, the sheet uses your time on each idea, a Deep Dive you started, a side you took in a debate and your quiz answers. Those signals are kept on your phone for two days and aren’t sent with your choices.</p>
 
-    <h3>Debate and Deep Dive (Wellbriefed Pro)</h3>
+    <h3>Debate and Deep Dive</h3>
     <ul>
-      <li><strong>Debate.</strong> What you type or say in a debate is sent to our server and on to our AI provider, Anthropic, to write the opponent’s reply. We send the conversation (up to its last 24 messages) and the story being debated, not your name, email or account ID. When a debate ends, its transcript, score and your rating are saved to your account, where only you can see them.</li>
-      <li><strong>Written answers.</strong> If you write your own answer in the Debate game, we ask first, then send it to our AI provider to score it and reply. We keep a record that you agreed, deleted with your account.</li>
-      <li>If a message suggests you may be in crisis, Wellbriefed doesn’t send it to the AI and shows support resources instead.</li>
-      <li><strong>Speaking in a debate.</strong> If you tap the microphone, your iPhone’s speech recognition turns your speech into text. Apple may process the audio on its servers, and Apple’s privacy policy applies. Wellbriefed doesn’t record or keep the audio; the text is used like typed text.</li>
+      <li><strong>Debate.</strong> You debate an AI opponent by picking answers, or by writing your own. Your picks, what you write, your score and your rating are saved to your account, where only you can see them.</li>
+      <li><strong>Written answers.</strong> If you write your own answer in the Debate game, we ask first, then send it to our AI provider, Anthropic, to score it and reply. We send your answer and the question and story being debated, not your name, email or account ID. We keep a record that you agreed, deleted with your account.</li>
+      <li>If an answer suggests you may be in crisis, Wellbriefed doesn’t send it to the AI and shows support resources instead.</li>
       <li><strong>Opponent voices.</strong> The opponent’s replies, never your words, are sent to ElevenLabs to be read aloud.</li>
       <li><strong>Deep Dive.</strong> The story or idea you choose is sent to Anthropic to research. Nothing about you is sent, and a finished dive is stored without any link to who asked for it.</li>
     </ul>
@@ -131,7 +131,7 @@
     </ul>
 
     <h3 id="debates-with-friends">Debates with friends</h3>
-    <p>You can challenge a friend to a debate on one of the day’s motions by sharing a code. This is for accounts only. Here is what Wellbriefed keeps when you do.</p>
+    <p>You can challenge a friend to a debate on one of the day’s motions by sharing a code. For now this is open only to our own testers, with an account. Here is what Wellbriefed keeps when you do.</p>
     <ul>
       <li><strong>What we keep.</strong> The match: the motion, the two players, the side each took, when each turn was due, and the scores. Each line you write in a match, and whether it passed our screening. A line that didn’t pass is kept only in your own match, and only you see why. Any report you make about a line or a player, and any player you block.</li>
       <li><strong>Who sees it.</strong> Your opponent sees your display name (or “A reader”) and your lines, but only lines that passed screening, and only once you have both written. Your opponent never sees your email, your account ID or anything else from your account. If a line or a player is reported, a person at Wellbriefed reads the reported line and its match to decide what to do. Blocking someone in a debate doesn’t tell them, or Wellbriefed’s team.</li>
@@ -165,7 +165,6 @@
     <ul>
       <li><strong>Notifications:</strong> only when you turn on the daily reminder, ask to be told when a Deep Dive is ready, or start a debate with a friend. The daily reminder is scheduled on your phone, at the time you choose; turn it on or off in <span class="path">Profile → Settings (the gear) → Notifications</span>. A Deep Dive notification is sent through Apple (see <a href="#notifications">Notifications</a> above). You can turn all of Wellbriefed’s notifications off in your iPhone’s Settings.</li>
       <li><strong>Camera and photos:</strong> only when you choose to take or pick a profile photo.</li>
-      <li><strong>Microphone and speech recognition:</strong> only when you speak in a debate.</li>
     </ul>
     <p>Wellbriefed doesn’t ask for your location or your contacts, and it doesn’t ask to track you.</p>
 
@@ -200,9 +199,9 @@
       <h3 id="p-apple">Apple</h3>
       <dl>
         <dt>Receives</dt>
-        <dd>Sign in with Apple, App Store purchases, the request to revoke Sign in with Apple when you delete your account, audio if you speak in a debate, and, if you allow notifications, your device’s push token with each Deep Dive notification.</dd>
+        <dd>Sign in with Apple, App Store purchases, the request to revoke Sign in with Apple when you delete your account, and, if you allow notifications, your device’s push token with each Deep Dive notification.</dd>
         <dt>Why</dt>
-        <dd>Sign-in, payments, speech recognition and notifications.</dd>
+        <dd>Sign-in, payments and notifications.</dd>
         <dt>Policy</dt>
         <dd><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></dd>
       </dl>
@@ -212,7 +211,7 @@
       <h3 id="p-anthropic">Anthropic</h3>
       <dl>
         <dt>Receives</dt>
-        <dd>Debate conversations, the lines you write in a debate with a friend, and Deep Dive subjects, sent from our server without your name, email or account ID.</dd>
+        <dd>The answers you write in a debate, the lines you write in a debate with a friend, and Deep Dive subjects, sent from our server without your name, email or account ID.</dd>
         <dt>Why</dt>
         <dd>The AI that writes the briefs, the debate replies and Deep Dives, and that screens and scores the lines in debates with friends.</dd>
         <dt>Policy</dt>
