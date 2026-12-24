@@ -148,10 +148,10 @@
     <p>Wellbriefed Pro is bought through the App Store. Apple handles payment, and we never see your card details. RevenueCat, our subscription service, links your purchase to your Wellbriefed account ID and tells our server whether your account has Wellbriefed Pro.</p>
 
     <h3>Crash reports</h3>
-    <p>If the app crashes or hits an error, it sends a report to Sentry: what went wrong, performance timings from some sessions, your device model, iOS and app version, and your Wellbriefed account ID. Not your email. Before a report leaves your phone, the app strips links that could expose your photo, and Sentry is set not to store your IP address. Sentry keeps crash and error reports for 30 days.</p>
+    <p>If the app crashes or hits an error, it sends a report to Sentry: what went wrong, performance timings from some sessions, your device model, iOS and app version, and your Wellbriefed account ID. Not your email. Before a report leaves your phone, the app strips links that could expose your photo. Sentry receives your IP address when the app sends a report, but the app tells it not to add the address to the report. Sentry keeps crash and error reports for 30 days.</p>
 
     <h3>Usage analytics</h3>
-    <p>To see which features work, the app sends usage events to PostHog: for example, which briefs you open, your quiz results, streak milestones, when you view Wellbriefed Pro or buy it, and when the app is opened or closed. Events carry your Wellbriefed account ID, device model, iOS and app version, language and time zone. PostHog receives your IP address when the app sends them, and is set to discard it rather than store it. PostHog keeps events for 1 year. We don’t send your email, your name or what you write.</p>
+    <p>To see which features work, the app sends usage events to PostHog: for example, which briefs you open, which news outlet’s full article you open, your quiz results, streak milestones, when you view Wellbriefed Pro or buy it, and when the app is opened or closed. Events carry your Wellbriefed account ID, device model, and iOS and app version. PostHog receives your IP address when the app sends them, but the app tells it not to work out where you are from it. PostHog keeps events for 1 year. We don’t send your email, your name or what you write.</p>
 
 
     <h3 id="notifications">Notifications</h3>
@@ -248,7 +248,7 @@
       <h3 id="p-sentry">Sentry</h3>
       <dl>
         <dt>Receives</dt>
-        <dd>Crash and error reports and performance samples, with your device model, iOS and app version, and your Wellbriefed account ID. Not your IP address. Kept for 30 days.</dd>
+        <dd>Crash and error reports and performance samples, with your device model, iOS and app version, and your Wellbriefed account ID. It receives your IP address when a report is sent, but the app tells it not to add the address to the report. Kept for 30 days.</dd>
         <dt>Why</dt>
         <dd>To find and fix bugs.</dd>
         <dt>Policy</dt>
@@ -260,7 +260,7 @@
       <h3 id="p-posthog">PostHog</h3>
       <dl>
         <dt>Receives</dt>
-        <dd>Usage events with your Wellbriefed account ID, device model, iOS and app version, language and time zone. It receives your IP address but discards it. Kept for 1 year.</dd>
+        <dd>Usage events with your Wellbriefed account ID, device model, and iOS and app version. It receives your IP address when the app sends them, but the app tells it not to work out where you are from it. Kept for 1 year.</dd>
         <dt>Why</dt>
         <dd>To understand which features people use.</dd>
         <dt>Policy</dt>
@@ -287,7 +287,7 @@
       <li>No ads, and no advertising code in the app.</li>
       <li>We don’t sell or rent your personal data, and we don’t share it for advertising.</li>
       <li>We don’t track you across other companies’ apps or websites, and Wellbriefed doesn’t use Apple’s advertising identifier.</li>
-      <li>We don’t collect your location or your contacts.</li>
+      <li>We don’t use your phone’s location services or collect your precise location, and we don’t read your contacts. We do keep your time zone and a news region, both from your phone’s settings.</li>
     </ul>
 
     <!-- ── 7 ──────────────────────────────────────────────────────────── -->
