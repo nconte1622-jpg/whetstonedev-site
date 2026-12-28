@@ -33,7 +33,7 @@
   <main id="main" class="wrap">
     <p class="eyebrow">Wellbriefed for iPhone</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p class="meta">Effective date: <time datetime="2026-12-27">December 27, 2026</time></p>
 
     <p class="lede">This explains what the Wellbriefed app collects, why, who else handles it, what other readers can see, and how to delete it.</p>
 
@@ -118,7 +118,7 @@
       <li><strong>Written answers.</strong> If you write your own answer in the Debate game, we ask first, then send it to our AI provider, Anthropic, to score it and reply. We send your answer and the question and story being debated, not your name, email or account ID. We keep a record that you agreed, deleted with your account.</li>
       <li>If an answer suggests you may be in crisis, Wellbriefed doesn’t send it to the AI and shows support resources instead.</li>
       <li><strong>Opponent voices.</strong> The opponent’s replies, never your words, are sent to ElevenLabs to be read aloud.</li>
-      <li><strong>Deep Dive.</strong> The story or idea you choose is sent to Anthropic to research. Nothing about you is sent, and a finished dive is stored without any link to who asked for it.</li>
+      <li><strong>Deep Dive.</strong> The story or idea you choose is sent to Anthropic to research. Nothing about you is sent. We keep a list of the dives you asked for with your account, so you can open them again.</li>
     </ul>
 
     <h3>Squads, challenges and reports</h3>
@@ -131,7 +131,7 @@
     </ul>
 
     <h3 id="debates-with-friends">Debates with friends</h3>
-    <p>You can challenge a friend to a debate on one of the day’s motions by sharing a code. For now this is open only to our own testers, with an account. Here is what Wellbriefed keeps when you do.</p>
+    <p>You’ll be able to challenge a friend to a debate on one of the day’s motions by sharing a code. This isn’t in the app yet. Here is what Wellbriefed will keep once it is.</p>
     <ul>
       <li><strong>What we keep.</strong> The match: the motion, the two players, the side each took, when each turn was due, and the scores. Each line you write in a match, and whether it passed our screening. A line that didn’t pass is kept only in your own match, and only you see why. Any report you make about a line or a player, and any player you block.</li>
       <li><strong>Who sees it.</strong> Your opponent sees your display name (or “A reader”) and your lines, but only lines that passed screening, and only once you have both written. Your opponent never sees your email, your account ID or anything else from your account. If a line or a player is reported, a person at Wellbriefed reads the reported line and its match to decide what to do. Blocking someone in a debate doesn’t tell them, or Wellbriefed’s team.</li>
@@ -158,7 +158,7 @@
     <p>If you allow notifications, Wellbriefed stores your device’s push token (a code from Apple that lets us send a notification to your device) with your account. We use it only to tell you when a Deep Dive you started or joined is ready, or did not finish, and when it’s your turn in a debate with a friend. Notifications are sent through Apple’s Push Notification service; no other company receives your token. The token is removed when you sign out, when Apple tells us it is no longer valid, or when you delete your account. You can turn notifications off at any time in your iPhone’s Settings.</p>
 
     <h3>On your phone</h3>
-    <p>Your sign-in is stored encrypted on your phone, with its key in the iPhone Keychain. Your settings, streak and recently loaded briefs are stored in the app so it opens quickly and works offline, along with two days of Shape tomorrow’s reading signals. Deleting the app removes them.</p>
+    <p>Your sign-in is stored in the iPhone Keychain. Your settings, streak and recently loaded briefs are stored in the app so it opens quickly and works offline, along with two days of Shape tomorrow’s reading signals. Deleting the app removes these and signs you out.</p>
 
     <!-- ── 3 ──────────────────────────────────────────────────────────── -->
     <h2 id="permissions">Permissions Wellbriefed asks for</h2>
@@ -192,6 +192,18 @@
         <dd>It hosts Wellbriefed’s database, sign-in, file storage and server functions.</dd>
         <dt>Policy</dt>
         <dd><a href="https://supabase.com/privacy">supabase.com/privacy</a></dd>
+      </dl>
+    </section>
+
+    <section class="party" aria-labelledby="p-cloudflare">
+      <h3 id="p-cloudflare">Cloudflare</h3>
+      <dl>
+        <dt>Receives</dt>
+        <dd>Your IP address and technical details about your device and connection, when you continue as a guest or use an email and password.</dd>
+        <dt>Why</dt>
+        <dd>Its Turnstile check tells people from bots. Cloudflare also uses these signals to improve that check.</dd>
+        <dt>Policy</dt>
+        <dd><a href="https://cloudflare.com/turnstile-privacy-policy/">cloudflare.com/turnstile-privacy-policy</a></dd>
       </dl>
     </section>
 
@@ -302,6 +314,7 @@
     <ul>
       <li>Reports you sent, or that were sent about you, are kept for moderation for 12 months after the account is deleted, with the names as they were shown but no longer linked to any account. Then they’re deleted.</li>
       <li>Copies already held by our providers: Sentry keeps crash reports for 30 days and PostHog keeps usage events for 1 year; RevenueCat keeps purchase records under its own retention period; and team alerts already posted to Discord stay there.</li>
+      <li>Some App Store purchase records stay after you delete your account, with your old account ID.</li>
       <li>Our server logs and daily database backups, for up to 7 days. After that, deleted data is gone from them too.</li>
     </ul>
 
@@ -322,7 +335,7 @@
 
     <!-- ── 9 ──────────────────────────────────────────────────────────── -->
     <h2 id="children">Children</h2>
-    <p>Wellbriefed is for people 16 and older, because readers can debate each other in it. It isn’t directed at anyone under 16, and we don’t knowingly collect personal data from them. If we learn that an account belongs to someone under 16, we delete it. If you think someone under 16 is using Wellbriefed, write to <a href="mailto:dev@whetstonedev.net">dev@whetstonedev.net</a>.</p>
+    <p>Wellbriefed is for people 16 and older. It isn’t directed at anyone under 16, and we don’t knowingly collect personal data from them. If we learn that an account belongs to someone under 16, we delete it. If you think someone under 16 is using Wellbriefed, write to <a href="mailto:dev@whetstonedev.net">dev@whetstonedev.net</a>.</p>
 
     <!-- ── 10 ─────────────────────────────────────────────────────────── -->
     <h2 id="choices">Your choices and rights</h2>
